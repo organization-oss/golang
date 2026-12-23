@@ -1,7 +1,7 @@
 # Usage
 
 ```go
-import packagego "github.com/gardusi-gustavo/package-go"
+import packagego "github.com/organization-oss/package-go"
 
 fmt.Println(packagego.Answer())
 ```

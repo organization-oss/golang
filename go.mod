@@ -1,3 +1,3 @@
-module github.com/gardusi-gustavo/package-go
+module github.com/organization-oss/package-go
 
 go 1.22

@@ -5,7 +5,7 @@ import (
 	"log"
 	"net/http"
 
-	packagego "github.com/gardusi-gustavo/package-go"
+	packagego "github.com/organization-oss/package-go"
 )
 
 func main() {
